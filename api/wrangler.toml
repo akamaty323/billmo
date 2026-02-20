@@ -1,0 +1,27 @@
+name = "billmo-api"
+main = "src/index.ts"
+compatibility_date = "2025-02-21"
+compatibility_flags = ["nodejs_compat"]
+
+[observability]
+enabled = true
+
+# Environment variables (set these via wrangler secret put)
+# LINE_CHANNEL_SECRET
+# LINE_CHANNEL_ACCESS_TOKEN
+# SUPABASE_URL
+# SUPABASE_ANON_KEY
+# SUPABASE_SERVICE_ROLE_KEY
+# ANTHROPIC_API_KEY
+# API_SECRET_KEY (for authentication)
+
+# KV namespaces for caching (optional)
+# [[kv_namespaces]]
+# binding = "CACHE"
+# id = "your-kv-namespace-id"
+
+# D1 database (optional, if you want to use Cloudflare D1 instead of Supabase)
+# [[d1_databases]]
+# binding = "DB"
+# database_name = "billmo-db"
+# database_id = "your-database-id"

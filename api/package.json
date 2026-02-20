@@ -1,0 +1,29 @@
+{
+  "name": "billmo-api",
+  "version": "1.0.0",
+  "description": "Billmo API - LINE Bot invoice automation service on Cloudflare Workers",
+  "main": "src/index.ts",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "start": "wrangler dev",
+    "cf-typegen": "wrangler types"
+  },
+  "keywords": ["hono", "cloudflare-workers", "line-bot", "invoice"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.38.0",
+    "@hono/zod-validator": "^0.7.6",
+    "@line/bot-sdk": "^9.5.0",
+    "@supabase/supabase-js": "^2.48.2",
+    "hono": "^4.12.0",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20250110.0",
+    "wrangler": "^4.0.0",
+    "typescript": "^5.7.2"
+  }
+}
